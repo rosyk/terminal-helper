@@ -1,0 +1,14 @@
+model: "qwen2.5-coder:3b"
+ollama_url_gen: "http://localhost:11434/api/generate"
+ollama_url_chat: "http://localhost:11434/api/chat"
+system_prompt_file: "system_prompt.txt"
+agent_prompt_file: "agent_prompt.txt"
+max_steps: 7
+colors:
+  suggested: "\x1b[1;32m"
+  agent: "\x1b[1;35m"
+  thought: "\x1b[1;34m"
+  action: "\x1b[1;32m"
+  output: "\x1b[0;37m"
+  done: "\x1b[1;32m"
+  reset: "\x1b[0m"
